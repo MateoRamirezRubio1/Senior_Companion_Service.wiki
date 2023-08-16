@@ -1,1 +1,1 @@
-Welcome to the Senior_Companion_Service wiki!
+Welcome to the Senior Companion Service wiki!
