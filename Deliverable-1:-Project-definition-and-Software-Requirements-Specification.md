@@ -299,6 +299,20 @@ FR20: The system should allow caregivers to update their skills and certificatio
 
 ## **Logical Database Requirements**
 
+[LR1]: The database shall follow normalization rules to avoid redundancy and improve data integrity. This involves splitting information into relational tables to minimize data duplication.
+
+[LR2]: The database shall provide security measures to protect sensitive user data. Use encryption to store sensitive information such as passwords and payment data.
+
+[LR3]: The system should provide a strong authentication method for users and companions to access the platform. Implement roles and permissions to ensure that only authorized users can perform certain actions.
+
+[LR4]: The system should provide an efficient design to ensure optimal performance, especially as the volume of data and users increases.
+
+[LR5]: The system shall provide mechanisms to handle concurrent bookings and avoid problems such as double bookings or schedule conflicts.
+
+[LR6]: The database should be able to scale easily as the platform grows in terms of users and functionalities.
+
+[LR7]: If the application is accessed with a different language, the system could provide the ability to store and display data in different languages and formats.
+
 ## **Design Constrains**
 **Web Browser Compatibility:**
 The system has been designed to ensure compatibility with a variety of popular web browsers, including Chrome, Firefox, Safari, and Edge. This compatibility ensures that users can access and utilize "Senior Company Service" regardless of their preferred browser.
