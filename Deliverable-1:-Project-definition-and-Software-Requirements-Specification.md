@@ -251,51 +251,49 @@ FR20: The system should allow caregivers to update their skills and certificatio
 
 ## **Usability Requirements**
 
-[UR1]: The escort booking process should be completed in a maximum of 3 minutes for experienced users and 5 minutes for new users.
+**[UR1]:** The escort booking process should be completed in a maximum of 3 minutes for experienced users and 5 minutes for new users.
 
-[UR2]: The booking interface should be intuitive and require no more than 3 steps to complete a booking.
+**[UR2]:** The booking interface should be intuitive and require no more than 3 steps to complete a booking.
 
-[UR3]: The navigation structure should be clear and logical, minimizing the need to backtrack through steps.
+**[UR3]:** The navigation structure should be clear and logical, minimizing the need to backtrack through steps.
 
-[UR4]: Text in the interface should have adequate font size and contrast to facilitate reading by older users.
+**[UR4]:** Text in the interface should have adequate font size and contrast to facilitate reading by older users.
 
-[UR5]: Instructions and error messages should be concise, clear and easy to understand.
+**[UR5]:** Instructions and error messages should be concise, clear and easy to understand.
 
-[UR6]: The interface should provide visual and/or auditory feedback when users perform actions, such as reservations or cancellations, to confirm that their request has been processed correctly.
+**[UR6]:** The interface should provide visual and/or auditory feedback when users perform actions, such as reservations or cancellations, to confirm that their request has been processed correctly.
 
-[UR7]: Users should be able to adjust interface settings, such as text size or color settings, according to their preferences.
+**[UR7]:** Users should be able to adjust interface settings, such as text size or color settings, according to their preferences.
 
-[UR8]: Users should be able to make a reservation without requiring more than 5 minutes of training, either through the interface or available help materials.
+**[UR8]:** Users should be able to make a reservation without requiring more than 5 minutes of training, either through the interface or available help materials.
 
-[UR9]: The system should provide clear and preventive warnings before users confirm the cancellation of a reservation, avoiding accidental cancellations.
+**[UR9]:** The system should provide clear and preventive warnings before users confirm the cancellation of a reservation, avoiding accidental cancellations.
 
-[UR10]: The interface should maintain a consistent look and feel across all pages, making it easier for users to become familiar with the system.
+**[UR10]:** The interface should maintain a consistent look and feel across all pages, making it easier for users to become familiar with the system.
 
-[UR11]: The system should offer a layout adaptable to multiple screen sizes.
+**[UR11]:** The system should offer a layout adaptable to multiple screen sizes.
 
 ## **Performance Requirements**
 
-### **Static Numerical Requirements:**
+### **Static numerical requirements:**
+**[PR1]:** The system should be able to operate efficiently with a minimum of 100 concurrent terminals at all times.
 
-**[PR1]:** The application must be able to operate efficiently with a minimum of 100 concurrent terminals at all times.
+**[PR2]:** The system should be able to handle at least 500 concurrent users during peak demand hours without experiencing significant performance degradation.
 
-**[PR2]:** The application must be able to handle at least 500 concurrent users during peak demand hours without experiencing significant performance degradation.
+**[PR3]:** The system should be able to handle the personal data of at least 1000 registered users, as well as the details of at least 500 activities available for accompaniment.
 
-**[PR3]:** The application must be able to handle the personal data of at least 1000 registered users, as well as details of at least 500 activities available for accompaniment.
+### **Dynamic numerical requirements:**
+**[PR4]:** The system should be able to process at least 150 transactions (reservations, cancellations, profile updates, etc.) per minute during peak hours.
 
-### **Dynamic Numerical Requirements:**
+**[PR5]:** The system should be able to process and display detailed activity and reservation information for at least 1,000 users in less than 3 seconds, even during peak load periods.
 
-**[PR4]:** The application must be able to process at least 150 transactions (reservations, cancellations, profile updates, etc.) per minute during peak hours.
+**[PR6]:** The system should provide an average page load time of maximum 2 seconds, even during peak load periods.
 
-**[PR5]:** The application must be able to process and display detailed activity and reservation information for at least 1000 users in less than 3 seconds, even during peak load periods.
+**[PR7]:** The system should provide notifications and messages with an average delivery latency of less than 2 seconds.
 
-**[PR6]:** The average page load time must not exceed 2 seconds, even at peak load periods.
+**[PR8]:** The application should provide a minimum availability of 99.9%, meaning that only a maximum downtime of 43.8 minutes per month is allowed.
 
-**[PR7]:** Notifications and messages sent through the messaging system should have an average delivery latency of less than 2 seconds.
-
-**[PR8]:** The application must have a minimum availability of 99.9%, meaning that only a maximum downtime of 43.8 minutes per month is allowed.
-
-**[PR9]:** The application architecture must be scalable to allow for increases in workload without significant performance degradation. It must be able to handle a 50% increase in load over a six-month period.
+**[PR9]:** The system should provide a scalable architecture to allow for increases in workload without significant performance degradation. It must be able to support a 50% increase in load over a six-month period.
 
 ## **Logical Database Requirements**
 
