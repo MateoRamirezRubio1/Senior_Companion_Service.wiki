@@ -251,27 +251,27 @@ FR20: The system should allow caregivers to update their skills and certificatio
 
 ## **Usability Requirements**
 
-**[UR1]:** The escort booking process should be completed in a maximum of 3 minutes for experienced users and 5 minutes for new users.
+**[UR1]:** The system shall provide a companion booking process with the ability to complete in a maximum of 3 minutes for experienced users and 5 minutes for new users.
 
-**[UR2]:** The booking interface should be intuitive and require no more than 3 steps to complete a booking.
+**[UR2]:** The system shall provide an intuitive booking interface with the ability to complete a booking in no more than 3 steps.
 
-**[UR3]:** The navigation structure should be clear and logical, minimizing the need to backtrack through steps.
+**[UR3]:** The system should provide a clear and logical navigation structure, minimizing the need to backtrack through steps.
 
-**[UR4]:** Text in the interface should have adequate font size and contrast to facilitate reading by older users.
+**[UR4]:** The system should provide an interface cop font size and contrast suitable for ease of reading for older users.
 
-**[UR5]:** Instructions and error messages should be concise, clear and easy to understand.
+**[UR5]:** The system should provide concise, clear and easy to understand instructions and error messages.
 
-**[UR6]:** The interface should provide visual and/or auditory feedback when users perform actions, such as reservations or cancellations, to confirm that their request has been processed correctly.
+**[UR6]:** The system shall provide visual and/or auditory feedback when users perform actions, such as reservations or cancellations, to confirm that their request has been processed correctly.
 
-**[UR7]:** Users should be able to adjust interface settings, such as text size or color settings, according to their preferences.
+**[UR7]:** The system could provide users with the ability to adjust interface settings according to their preferences, such as text size or colors.
 
-**[UR8]:** Users should be able to make a reservation without requiring more than 5 minutes of training, either through the interface or available help materials.
+**[UR8]:** The system should provide users with the ability to make a reservation without requiring more than 5 minutes of training, either through the interface or available help materials.
 
-**[UR9]:** The system should provide clear and preventive warnings before users confirm the cancellation of a reservation, avoiding accidental cancellations.
+**[UR9]:** The system should provide clear and preemptive warnings before users confirm the cancellation of a reservation, avoiding accidental cancellations.
 
-**[UR10]:** The interface should maintain a consistent look and feel across all pages, making it easier for users to become familiar with the system.
+**[UR10]:** The system should provide an interface with a consistent look and feel on all pages, making it easy for users to become familiar with the system.
 
-**[UR11]:** The system should offer a layout adaptable to multiple screen sizes.
+**[UR11]:** The system could provide a layout adaptable to multiple screen sizes.
 
 ## **Performance Requirements**
 
