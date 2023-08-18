@@ -209,45 +209,45 @@ To optimize the process of requesting services, it is imperative to incorporate 
 Moreover, the geographical aspect plays a pivotal role in connecting service seekers with providers. Implementing a location interface, modeled after platforms like Google Maps, offers a practical solution. This interface allows users to pinpoint their current location, ensuring accurate and precise service requests. On the providers' end, this feature facilitates efficient allocation of services, matching them with requests based on proximity. As a result, users can expect quicker response times and service providers can optimize their route planning
 
 ## **Functions**
-FR01: The system must provide the ability for non-registered users to create a new account.
+**FR01:** The system must provide the ability for non-registered users to create a new account.
 
-FR02: The system must allow users with existing accounts to log in.
+**FR02:** The system must allow users with existing accounts to log in.
 
-FR03: The system must provide logged-in users the capability to edit their personal information.
+**FR03:** The system must provide logged-in users the capability to edit their personal information.
 
-FR04: The system must offer an interface where users can specify details such as needs, medical restrictions, and dietary restrictions.
+**FR04:** The system must offer an interface where users can specify details such as needs, medical restrictions, and dietary restrictions.
 
-FR05: The system should maintain a booking history displaying past activities and the corresponding service durations.
+**FR05:** The system should maintain a booking history displaying past activities and the corresponding service durations.
 
-FR06: The system must analyze user login data and preferences to generate suitable caregiver recommendations.
+**FR06:** The system must analyze user login data and preferences to generate suitable caregiver recommendations.
 
-FR07: The system must send booking confirmations to users upon successful appointment scheduling.
+**FR07:** The system must send booking confirmations to users upon successful appointment scheduling.
 
-FR08: The system may provide caregiver recommendations based on user preferences and needs.
+**FR08:** The system may provide caregiver recommendations based on user preferences and needs.
 
-FR09: The system may offer virtual companionship services.
+**FR09:** The system may offer virtual companionship services.
 
-FR10: The system should enable users to rate and review caregivers after each session.
+**FR10:** The system should enable users to rate and review caregivers after each session.
 
-FR11: The system must send notifications to users regarding upcoming appointments, session reminders, and changes to their bookings.
+**FR11:** The system must send notifications to users regarding upcoming appointments, session reminders, and changes to their bookings.
 
-FR12: The system must allow users to book sessions considering their individual needs and schedules.
+**FR12:** The system must allow users to book sessions considering their individual needs and schedules.
 
-FR13: The system must facilitate easy communication between users and caregivers through in-app messaging or chat.
+**FR13:** The system must facilitate easy communication between users and caregivers through in-app messaging or chat.
 
-FR14: The system should allow users to cancel or reschedule appointments within a specified timeframe.
+**FR14:** The system should allow users to cancel or reschedule appointments within a specified timeframe.
 
-FR15: The system must have a feedback mechanism to gather user input on their experience and suggestions for improvements.
+**FR15:** The system must have a feedback mechanism to gather user input on their experience and suggestions for improvements.
 
-FR16: The system must allow caregivers to update their availability and accept or decline session requests.
+**FR16:** The system must allow caregivers to update their availability and accept or decline session requests.
 
-RF17: The system should enable both administrator and users to securely log into their accounts with appropriate authentication.
+**RF17:** The system should enable both administrator and users to securely log into their accounts with appropriate authentication.
 
-FR18: The system must ensure the privacy and security of user data, including personal and payment information.
+**FR18:** The system must ensure the privacy and security of user data, including personal and payment information.
 
-FR19: The system must allow users to search and filter caregivers based on criteria like availability, expertise, and user ratings.
+**FR19:** The system must allow users to search and filter caregivers based on criteria like availability, expertise, and user ratings.
 
-FR20: The system should allow caregivers to update their skills and certifications to keep their profiles accurate and up-to-date.
+**FR20:** The system should allow caregivers to update their skills and certifications to keep their profiles accurate and up-to-date.
 
 ## **Usability Requirements**
 
@@ -297,19 +297,19 @@ FR20: The system should allow caregivers to update their skills and certificatio
 
 ## **Logical Database Requirements**
 
-[LR1]: The database shall follow normalization rules to avoid redundancy and improve data integrity. This involves splitting information into relational tables to minimize data duplication.
+**[LR1]:** The database shall follow normalization rules to avoid redundancy and improve data integrity. This involves splitting information into relational tables to minimize data duplication.
 
-[LR2]: The database shall provide security measures to protect sensitive user data. Use encryption to store sensitive information such as passwords and payment data.
+**[LR2]:** The database shall provide security measures to protect sensitive user data. Use encryption to store sensitive information such as passwords and payment data.
 
-[LR3]: The system should provide a strong authentication method for users and companions to access the platform. Implement roles and permissions to ensure that only authorized users can perform certain actions.
+**[LR3]:** The system should provide a strong authentication method for users and companions to access the platform. Implement roles and permissions to ensure that only authorized users can perform certain actions.
 
-[LR4]: The system should provide an efficient design to ensure optimal performance, especially as the volume of data and users increases.
+**[LR4]:** The system should provide an efficient design to ensure optimal performance, especially as the volume of data and users increases.
 
-[LR5]: The system shall provide mechanisms to handle concurrent bookings and avoid problems such as double bookings or schedule conflicts.
+**[LR5]:** The system shall provide mechanisms to handle concurrent bookings and avoid problems such as double bookings or schedule conflicts.
 
-[LR6]: The database should be able to scale easily as the platform grows in terms of users and functionalities.
+**[LR6]:** The database should be able to scale easily as the platform grows in terms of users and functionalities.
 
-[LR7]: If the application is accessed with a different language, the system could provide the ability to store and display data in different languages and formats.
+**[LR7]:** If the application is accessed with a different language, the system could provide the ability to store and display data in different languages and formats.
 
 ## **Design Constrains**
 **Web Browser Compatibility:**
