@@ -9,17 +9,17 @@
 - 2.0 [Mock-ups](#mockup)
 - 3.0 [Video](#video)
 
-# 1.0 Architecture & Data
-## 1.1 Deployment diagram
+## 1.0 Architecture & Data
+### 1.1 Deployment diagram
 
 ![deployment-diagram](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/34e7f067-d95b-47aa-a386-2ce3bdbeed47)
 
-## 1.2 Component diagram
+### 1.2 Component diagram
 
-## 1.3 Data model
+### 1.3 Data model
 ![Imagen de WhatsApp 2023-09-09 a las 00 55 49](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/be708fc3-004b-4146-9617-ccace86118cb)
 
 
-# 2.0 Mock-ups 
+## 2.0 Mock-ups 
 
-# 3.0 Video
+## 3.0 Video
