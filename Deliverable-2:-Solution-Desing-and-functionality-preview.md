@@ -22,5 +22,20 @@
 
 
 ## 2.0 Mock-ups 
+#### Home page
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/fb8fbda1-4a29-4659-97bf-e25b4eb79a84)
+#### Services page
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/90f35f1b-9245-49a0-bb8c-4d13e0a7d164)
+#### Reservation 
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/03420340-9e42-4d71-9ae0-fabf098b40d3)
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/579f2fd4-2f89-40a1-a773-25741d6f5a11)
+#### Contact us
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/cfc81e52-71a1-4038-b83a-693e82cb0e11)
+#### Login form
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/3bd9d999-3d60-43a0-94ed-e7ec97ac0ed9)
+
+#### Edit profile
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/71685743-8f3f-4f26-ba0b-592200b97773)
+
 
 ## 3.0 Video
