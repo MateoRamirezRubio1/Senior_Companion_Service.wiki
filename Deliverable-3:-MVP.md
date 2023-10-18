@@ -21,7 +21,8 @@
 
 ## 2.0 Corporate Image
 ### Logo
-<img width="375" alt="Logo  SeCe" src="https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/3a64de26-1c36-4617-bb0b-15d1f049afaa">
+<img width="375" alt="Logo  SeCe slogan" src="https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/25e0f4cf-8664-4c4f-a190-b91e32643880">
+
 
 
 
