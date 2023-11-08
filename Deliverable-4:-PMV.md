@@ -19,6 +19,25 @@
 
 
 # **Project Requirements**
+| Requisito identificador | Requisito | Desarrollado (Sí/No) |
+| ------------ | ------------ | ------------ |
+| FR01    |   |     |
+| FR02    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+| FR03    |   |     |
+
+
 # **Poster**
 # **System Design**
 ## **Logic View**
