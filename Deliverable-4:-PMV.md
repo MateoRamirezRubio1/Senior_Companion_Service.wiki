@@ -30,6 +30,7 @@
 # **Repository**
 # **Video**
 # **Project Management**
+## **Backlog**
 ## **Weekly Meetings**
 ## **Retrospective**
 # **Sprint Review**
