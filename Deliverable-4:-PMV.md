@@ -50,6 +50,15 @@
 ## **Implementation View**
 ## **Deployment View**
 # **Usability Analysis**
+| Comentario / Observación | Posible acción de mejora | Implementación de mejoras (Sí/No) |
+| ------------------------ | ----------------------- | ------------------------ |
+|                         |                         |                          |
+|                         |                         |                          |
+|                         |                         |                          |
+|                         |                         |                          |
+|                         |                         |                          |
+
+
 # **Future Work**
 # **Repository**
 # **Video**
