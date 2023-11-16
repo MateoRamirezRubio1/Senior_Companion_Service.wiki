@@ -12,7 +12,6 @@
 - 6.0 [Repository](#repository)
 - 7.0 [Video](#video)
 - 8.0 [Project Management](#project-management)
-    - 8.2 [Weekly Meetings](#weekly-meetings)
     - 8.3 [Retrospective](#retrospective)
 
 
@@ -240,7 +239,6 @@ https://github.com/MateoRamirezRubio1/Senior_Companion_Service/tree/development#
 
 # **Video**
 # **Project Management**
-## **Weekly Meetings**
 ## **Retrospective**
 ### Best practices:
 
