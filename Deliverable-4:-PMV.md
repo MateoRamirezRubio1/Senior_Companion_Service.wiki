@@ -242,6 +242,48 @@ https://github.com/MateoRamirezRubio1/Senior_Companion_Service/tree/development#
 # **Project Management**
 ## **Weekly Meetings**
 ## **Retrospective**
+### Best practices:
+
+1. **Comunicación Efectiva:**
+   - Mantener una comunicación abierta y regular entre los miembros del equipo para asegurar que todos estén al tanto de los avances y posibles obstáculos.
+
+2. **Reuniones de Planificación Efectivas:**
+   - Continuar realizando reuniones de planificación de sprint efectivas para definir y priorizar las tareas.
+
+3. **Pruebas Continuas:**
+   - Seguir practicando pruebas continuas para garantizar la calidad del código y reducir la posibilidad de errores.
+
+4. **Iteraciones Constantes:**
+   - Realizar iteraciones constantes y ajustes según los comentarios del equipo para mantener la flexibilidad en el desarrollo.
+
+### Process improvements:
+
+1. **Integración Continua:**
+   - Implementar prácticas de integración continua para reducir los problemas de integración y mejorar la eficiencia del desarrollo.
+
+2. **Refinamiento del Producto:**
+   - Considerar introducir sesiones regulares de refinamiento del producto para revisar y ajustar los objetivos y requisitos del proyecto.
+
+3. **Feedback del Usuario:**
+   - Iniciar la recopilación regular de feedback de usuarios, incluso si la página aún no está completa, para ajustar el desarrollo según las necesidades reales.
+
+4. **Mejora de Estimaciones:**
+   - Trabajar en mejorar las estimaciones de tiempo para las tareas, basándonos en la experiencia acumulada en sprints anteriores.
+
+### Process problems and bottlenecks:
+
+1. **Procesos Obsoletos:**
+   - Identificar y abandonar procesos obsoletos que puedan estar ralentizando el desarrollo sin agregar valor significativo.
+
+2. **Falta de Retroalimentación:**
+   - Dejar de depender exclusivamente de la retrospectiva del sprint para obtener feedback, buscar maneras de obtener retroalimentación continua del equipo y de los usuarios.
+
+3. **Ignorar Señales de Problemas:**
+   - Dejar de pasar por alto señales tempranas de problemas o bloqueos, abordarlos de inmediato para evitar que se conviertan en obstáculos mayores.
+
+4. **Falta de Flexibilidad:**
+   - Evitar ser demasiado rígido en la planificación y sé más flexible para adaptarte a cambios necesarios.
+
 
 
 
