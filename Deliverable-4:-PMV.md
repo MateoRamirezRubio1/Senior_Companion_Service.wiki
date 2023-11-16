@@ -48,6 +48,8 @@
 
 # **System Design**
 ## **Logic View**
+![image](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/103535310/7c5e6dd3-6dc1-4ca3-92fd-627d4b0f44b2)
+
 ## **Data Model**
 ![Imagen de WhatsApp 2023-09-09 a las 00 55 49](https://github.com/MateoRamirezRubio1/Senior_Companion_Service/assets/106849128/be708fc3-004b-4146-9617-ccace86118cb)
 ### Tabla: User
