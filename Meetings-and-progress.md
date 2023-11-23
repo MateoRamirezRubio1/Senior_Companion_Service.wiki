@@ -28,4 +28,10 @@ Some Models on the code were developed and others were created, as same as the v
 # **November 8**
 Some functionalities related to edit porfile, Companion, Certification, TimeAvailability, Skill, Reference y Cuntomer, MedicalInformation, Preference. Also, the improvement of the first form was created to use the information from the database
 
+# **November 9**
+Now the user can choose wich companions wants through the appoiment form, selecting among the companions registered on the database
+
+# **November 20**
+
+Some features around the companion were made. Now they can attach their certificates, skills and adjust their time availability
 
