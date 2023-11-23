@@ -189,11 +189,11 @@
 # **Usability Analysis**
 | Comentario / Observación | Posible acción de mejora | Implementación de mejoras (Sí/No) |
 | ------------------------ | ----------------------- | ------------------------ |
-||||
-||||
-||||
-||||
-||||
+|Los empleados desean poder subir sus certificados en formato PDF para compartir su formación y calificaciones.|Implementar una función que permita a los empleados cargar certificados en formato PDF.|Sí|
+|Algunos usuarios expresan preocupaciones sobre la privacidad de sus datos.|Reforzar las medidas de seguridad y proporcionar información clara sobre la política de privacidad.|Sí|
+|Los ancianos expresan el deseo de poder registrar información médica relevante, como alergias y condiciones de salud, en sus perfiles para una mejor coordinación con los cuidadores.|Introducir una sección en los perfiles de los ancianos que les permita ingresar y actualizar información médica clave, como alergias, condiciones preexistentes y medicamentos.|Sí|
+|No hay una opción clara para dejar comentarios sobre la plataforma en general.|Implementar una sección de retroalimentación fácilmente accesible.|No|
+|Falta una sección de recursos educativos para usuarios nuevos.|Agregar una sección con guías y recursos educativos.|No|
 
 # **Future Work**
 Future work for the "Senior Company Service" software may include the following additional functionalities:
